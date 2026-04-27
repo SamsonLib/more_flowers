@@ -1,0 +1,10 @@
+[package]
+name = "simple_window"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bytemuck = { version = "1.25.0", features = [ "derive" ] }
+pollster = "0.4.0"
+wgpu = "28.0.0"
+winit = "0.30.12"
